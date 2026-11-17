@@ -1,10 +1,10 @@
 # Hi there 👋, I'm Marc Fleury
 
-🔭 Currently working on **reinventing Budget and Financial applications, building fundamentals as an Open-Source library in C++20 / Go**. More to come!
+🔭 Currently working on the **AI branch** at 42 Barcelona: constrained decoding (logit masking), RAG (TF-IDF/BM25), and building agent loops from scratch. More to come!
 
-🌱 I’m learning **C++20, Go, Python, SQL, and Product Development**
+🌱 I’m learning **LLM engineering**: Python, function calling,retrieval, and agent orchestration
 
-💬 Ask me about **C, Docker, C++, Go, Project Management, Supply Chain, Logistics, or Transportation**
+💬 Ask me about **Python, C/C++, Go, Docker, LLM tooling — and how 15 years in Amazon logistics shaped how I build software**
 
 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/marc-fleury-5591052a)**
 
