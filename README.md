@@ -1,8 +1,8 @@
 # Hi there 👋, I'm Marc Fleury
 
-🔭 Currently working on the **AI branch** at 42 Barcelona: constrained decoding (logit masking), RAG (TF-IDF/BM25), and building agent loops from scratch. More to come!
+🔭 Currently working on the **AI branch** at 42 Barcelona: constrained decoding (logit masking), RAG (TF-IDF/BM25), and building agent loops from scratch.
 
-🌱 I’m learning **LLM engineering**: Python, function calling,retrieval, and agent orchestration
+🌱 I’m learning **LLM engineering**: Python, function calling, retrieval, and agent orchestration
 
 💬 Ask me about **Python, C/C++, Go, Docker, LLM tooling — and how 15 years in Amazon logistics shaped how I build software**
 
