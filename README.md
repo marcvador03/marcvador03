@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Marc Fleury
 
-🔭 Currently working on the **AI branch** at 42 Barcelona: constrained decoding (logit masking), RAG (TF-IDF/BM25), and building agent loops from scratch.
+🔭 Just callmemaybe as an AI project — function calling via constrained decoding, from scratch. Now polishing it and moving to RAG (TF-IDF/BM25) and agent loops in 42 Barcelona's AI branch.
 
 🌱 I’m learning **LLM engineering**: Python, function calling, retrieval, and agent orchestration
 
@@ -12,14 +12,15 @@
 
 
 ## 🛠️ My Tech Stack
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 
 ## 🌟 Featured Projects
+- **[Call Me Maybe](https://github.com/marcvador03/callmemaybe)** – Function calling with constrained decoding: hand-built token masks and a format state machine force a local Qwen3-0.6B to emit 100% schema-valid function calls. Pure Python, no ML frameworks.
 - **[Taskmaster](https://github.com/mrlouf/taskmaster)** – A process manager for Linux based on Supervisor, developed in a group of 2 in Go.
 - **[Transcendance](https://github.com/git-robi/ft_transcendence)** – A real-time Pong game using React (frontend) and Express (backend), in a containerized solution (Docker) with a dedicated installer (Go).
 - **[Minishell](https://github.com/marcvador03/minishell)** – A project developed in C99 that mimics several features of Bash, including command execution, pipes, redirections, environment variables, and built-in commands.
