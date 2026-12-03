@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Marc Fleury
 
-🔭 Just callmemaybe as an AI project — function calling via constrained decoding, from scratch. Now polishing it and moving to RAG (TF-IDF/BM25) and agent loops in 42 Barcelona's AI branch.
+🔭 Just shipped Call Me Maybe as an AI project — function calling via constrained decoding, from scratch. Now polishing it and moving to RAG (TF-IDF/BM25) and agent loops in 42 Barcelona's AI branch.
 
 🌱 I’m learning **LLM engineering**: Python, function calling, retrieval, and agent orchestration
 
